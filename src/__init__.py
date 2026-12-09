@@ -1,0 +1,1 @@
+"""Elderly Assistance System package."""

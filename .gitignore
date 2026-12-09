@@ -1,0 +1,21 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime logs & captured snapshots
+logs/
+
+# YOLO model weights (auto-downloaded on first run)
+*.pt
+
+# Environment secrets
+.env
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
